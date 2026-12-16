@@ -14,6 +14,14 @@ El Blueprint `BP_TableroEcos` parte de una espiral completa y aplica giros inver
 
 ## Gameplay
 
+![Tablero desordenado en tercera persona](docs/capturas/tablero-inicial.jpg)
+
+*Tablero al inicio de la partida.*
+
+![Tablero con la espiral reconstruida](docs/capturas/espiral-reconstruida.jpg)
+
+*Espiral reconstruida antes de que aparezca el siguiente puzle.*
+
 [Ver o descargar el vídeo de gameplay (MP4)](gameplay.mp4)
 
 ## Descarga para macOS
