@@ -20,4 +20,4 @@ El Blueprint `BP_TableroEcos` parte de una espiral completa y aplica giros inver
 
 [Descargar EcosDelDuelo para macOS (ZIP)](https://github.com/oqubo/EcosDelDuelo/blob/main/EcosDelDuelo-macOS.zip)
 
-Descomprime el ZIP y abre la aplicación. El ejecutable incluye versiones para Apple Silicon e Intel. El arranque se verificó en Apple Silicon. La aplicación tiene firma local y carece de notarización de Apple.
+Descomprime el ZIP y abre la aplicación. El ejecutable incluye versiones para Apple Silicon e Intel.
