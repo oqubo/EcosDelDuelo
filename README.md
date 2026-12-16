@@ -1,6 +1,6 @@
 # Ecos del duelo
 
-Prototipo de puzles en tercera persona hecho con Blueprints en Unreal Engine 5.9. La espiral parece casi intacta a primera vista, una idea visual inspirada en la negación dentro del duelo.
+Ecos del duelo es un prototipo de puzles en tercera persona hecho con Blueprints en Unreal Engine 5.9. En el TFM estamos desarrollando un juego sobre las etapas del duelo en el que cada laberinto termina con un puzle. Aprovecho esta práctica para prototipar el de la negación. La espiral parece intacta a primera vista, aunque algunas losas estén giradas.
 
 ## Jugar desde Unreal
 
@@ -15,7 +15,3 @@ El Blueprint `BP_TableroEcos` parte de una espiral completa y aplica giros inver
 ## Gameplay
 
 [Ver o descargar el vídeo de gameplay (MP4)](gameplay.mp4)
-
-## Empaquetar para Windows
-
-En un equipo Windows con Unreal Engine 5.9, abre el proyecto y selecciona **Platforms → Windows → Package Project**. Elige la configuración **Shipping** si vas a distribuir el ejecutable. Comparte la carpeta empaquetada completa, que incluye el ejecutable y los datos del juego.
